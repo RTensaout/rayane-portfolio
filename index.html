@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rayane Tensaout - Web Developer</title>
-<meta name="description" content="Rayane Tensaout, Web Developer: modern websites, front-end, sales funnels. EN / FR / AR.">
+<title>Rayane Tensaout - Création de sites web à Béjaïa</title>
+<meta name="description" content="Rayane Tensaout, développeur web à Béjaïa : sites pour restaurants, salons et commerces. FR / EN / AR.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
@@ -39,6 +39,7 @@ h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;font-weight:800;margin:20
 [dir=rtl] h1{letter-spacing:0;line-height:1.3}
 .role{font-size:1.25rem;color:var(--ac);font-weight:600}
 .lead{color:var(--mu);max-width:56ch;margin:18px 0 28px}
+.local{color:var(--ac2);font-weight:600;margin:-12px 0 22px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--ln);background:var(--sf);transition:transform .2s,border-color .2s}
 .btn:hover{transform:translateY(-2px);border-color:var(--ac)}
@@ -77,11 +78,17 @@ h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;margin-bottom:12px;lette
 .card.feat .shot{flex:1.2;aspect-ratio:auto;border:0;border-inline-end:1px solid var(--ln);min-height:260px}
 .card.feat .cb{flex:1;justify-content:center;padding:32px}.card.feat h3{font-size:1.5rem}
 @media(max-width:820px){.card.feat{flex-direction:column}.card.feat .shot{aspect-ratio:16/10;min-height:0}}
+.pack ul{list-style:none;color:var(--mu);font-size:.9rem;display:grid;gap:6px;flex:1;margin:6px 0 10px}
+.pack li::before{content:"✓ ";color:var(--ac);font-weight:800}
+.price{font-size:1.35rem;font-weight:800}
+.card.pop{border-color:var(--ac)}
+.note{color:var(--mu);font-size:.9rem;margin-top:22px}
 .contact{background:var(--sf);border:1px solid var(--ln);border-radius:28px;padding:48px 32px;text-align:center}
 .contact p{color:var(--mu);margin:0 auto 28px;max-width:52ch}
 .cl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .cl a{direction:ltr}
-footer{text-align:center;color:var(--mu);font-size:.85rem;padding:36px 0}
+.wa-float{position:fixed;inset-block-end:18px;inset-inline-end:18px;z-index:30;background:#25d366;color:#0f1220;font-weight:700;font-size:.9rem;padding:12px 18px;border-radius:99px;box-shadow:0 6px 20px #0006}
+footer{text-align:center;color:var(--mu);font-size:.85rem;padding:36px 0 80px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -92,6 +99,7 @@ footer{text-align:center;color:var(--mu);font-size:.85rem;padding:36px 0}
 <li><a href="#about" data-i="nav_about"></a></li>
 <li><a href="#skills" data-i="nav_skills"></a></li>
 <li><a href="#projects" data-i="nav_projects"></a></li>
+<li><a href="#offers" data-i="nav_offers"></a></li>
 <li><a href="#contact" data-i="nav_contact"></a></li>
 </ul>
 <div class="tools">
@@ -108,9 +116,11 @@ footer{text-align:center;color:var(--mu);font-size:.85rem;padding:36px 0}
 <h1>Rayane Tensaout</h1>
 <div class="role" data-i="role"></div>
 <p class="lead" data-i="intro"></p>
+<p class="local" data-i="local"></p>
 <div class="btns">
-<a class="btn p" href="CV-Rayane-Tensaout.pdf" download data-i="cv"></a>
-<a class="btn" href="#contact" data-i="contactme"></a>
+<a class="btn p" href="https://wa.me/213556283006" target="_blank" rel="noopener" data-i="wa"></a>
+<a class="btn" href="CV-Rayane-Tensaout.pdf" download data-i="cv"></a>
+<a class="btn" href="#offers" data-i="seeoffers"></a>
 <a class="btn" href="#projects" data-i="seework"></a>
 </div>
 <div class="stats">
@@ -144,29 +154,41 @@ footer{text-align:center;color:var(--mu);font-size:.85rem;padding:36px 0}
 <div class="grid" id="grid"></div>
 </section>
 
+<section id="offers">
+<h2 data-i="nav_offers"></h2>
+<p class="sub" data-i="offersub"></p>
+<div class="grid" id="offers-grid"></div>
+<p class="note" data-i="offernote"></p>
+</section>
+
 <section id="contact">
 <div class="contact">
 <h2 data-i="ctitle"></h2>
 <p data-i="ctext"></p>
 <div class="cl">
-<a class="btn p" href="mailto:rayanetensaout@gmail.com">rayanetensaout@gmail.com</a>
+<a class="btn p" href="https://wa.me/213556283006" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="mailto:rayanetensaout@gmail.com">rayanetensaout@gmail.com</a>
 <a class="btn" href="tel:+213556283006">+213 556 28 30 06</a>
-<a class="btn" href="https://wa.me/213556283006" target="_blank" rel="noopener">WhatsApp</a>
 </div>
 </div>
 </section>
 </main>
+<a class="wa-float" href="https://wa.me/213556283006" target="_blank" rel="noopener">WhatsApp</a>
 <footer>© <span id="y"></span> Rayane Tensaout</footer>
 
 <script>
 const T={
-en:{nav_about:"About",nav_skills:"Skills",nav_projects:"Projects",nav_contact:"Contact",avail:"Available: full-time, remote or freelance",role:"Web Developer",
-intro:"I build modern, fast and responsive websites and sales funnels that help businesses get noticed and get clients.",cv:"Download my CV",contactme:"Contact me",seework:"See my work",
+en:{nav_about:"About",nav_skills:"Skills",nav_projects:"Projects",nav_offers:"Services",nav_contact:"Contact",avail:"Available: full-time, remote or freelance",role:"Web Developer",
+intro:"I build modern, fast and responsive websites and sales funnels that help businesses get noticed and get clients.",local:"Websites for restaurants, salons and shops in Béjaïa.",wa:"WhatsApp me",cv:"Download my CV",contactme:"Contact me",seework:"See my work",seeoffers:"See my offers",
 st1:"projects online",st2:"languages on site",st3:"multilingual sites",
 about1:"I am a Web Developer with a background in Web Engineering (INSIM Béjaïa / ESGI Paris) and internship experience at Paylight (Paris), where I improved the official website and built a complete sales funnel with Système.io.",
 about2:"I work with HTML, CSS, JavaScript, WordPress, responsive integration and basic SEO. I am motivated, reliable and curious, and I want to grow inside a technical team on real projects for real clients.",
 path:"Background",deg:"International Bachelor's degree in Web Engineering",intern:"Web developer internship",
 skillsub:"The tools I use to design, build and launch websites.",projsub:"A selection of websites and platforms I designed and developed.",
+offersub:"Clear packs, fair prices. Free demo before you commit.",offernote:"Optional monthly maintenance available. Deposit required to start the final website.",offerCta:"Ask for this pack",
+k:[["Starter","Showcase","From ___ DA",["1 mobile-first page","WhatsApp button","Google Maps","Delivery in a few days"],"Hello, I am interested in the Showcase pack."],
+["Most popular","Pro","From ___ DA",["3 to 5 pages","Bilingual FR/AR","Contact form","Basic SEO"],"Hello, I am interested in the Pro pack."],
+["Complete","Premium","From ___ DA",["Multilingual FR/EN/AR","Menu or catalog","Booking system","Domain + hosting for 1 year"],"Hello, I am interested in the Premium pack."]],
 ctitle:"Let's work together",ctext:"Looking for a web developer for a job, an internship or a freelance project? Send me a message, I reply quickly.",visit:"View website",
 p:[["Esperance Seddouk Handball U14","Website for the U14 handball team of Esperance Seddouk: team presentation, news and club information.","New"],
 ["Paylight Official Website","Front-end integration, responsive design, new sections and SEO optimization of the company website.","Internship"],
@@ -177,13 +199,17 @@ p:[["Esperance Seddouk Handball U14","Website for the U14 handball team of Esper
 ["Nexus Consulting","Company website in FR/EN/AR with RTL/LTR support and mobile optimization.","Multilingual"],
 ["PulseAI: AI SaaS Platform","Showcase for an AI automation platform: features, pricing, testimonials and contact form.","SaaS"],
 ["Blood Donation Platform","Connects donors and recipients by blood type and location, with urgent requests and an admin dashboard.","Platform"]]},
-fr:{nav_about:"À propos",nav_skills:"Compétences",nav_projects:"Projets",nav_contact:"Contact",avail:"Disponible : temps plein, remote ou freelance",role:"Développeur Web",
-intro:"Je crée des sites web et des tunnels de vente modernes, rapides et responsive qui aident les entreprises à se faire remarquer et à trouver des clients.",cv:"Télécharger mon CV",contactme:"Me contacter",seework:"Voir mes projets",
+fr:{nav_about:"À propos",nav_skills:"Compétences",nav_projects:"Projets",nav_offers:"Offres",nav_contact:"Contact",avail:"Disponible : temps plein, remote ou freelance",role:"Développeur Web",
+intro:"Je crée des sites web et des tunnels de vente modernes, rapides et responsive qui aident les entreprises à se faire remarquer et à trouver des clients.",local:"Sites web pour restaurants, salons et commerces à Béjaïa.",wa:"Écrivez-moi sur WhatsApp",cv:"Télécharger mon CV",contactme:"Me contacter",seework:"Voir mes projets",seeoffers:"Voir mes offres",
 st1:"projets en ligne",st2:"langues sur le site",st3:"sites multilingues",
 about1:"Je suis développeur web avec une formation en Ingénierie Web (INSIM Béjaïa / ESGI Paris) et une expérience de stage chez Paylight (Paris), où j'ai amélioré le site officiel et créé un tunnel de vente complet avec Système.io.",
 about2:"Je travaille avec HTML, CSS, JavaScript, WordPress, l'intégration responsive et les bases du SEO. Motivé, fiable et curieux, je veux progresser au sein d'une équipe technique sur de vrais projets pour de vrais clients.",
 path:"Parcours",deg:"Licence internationale en Ingénierie Web",intern:"Stage développeur web",
 skillsub:"Les outils que j'utilise pour concevoir, développer et lancer des sites.",projsub:"Une sélection de sites et de plateformes que j'ai conçus et développés.",
+offersub:"Des packs clairs, des prix justes. Démo gratuite avant de vous engager.",offernote:"Maintenance mensuelle en option. Un acompte est demandé pour démarrer le site final.",offerCta:"Demander ce pack",
+k:[["Départ","Vitrine","À partir de ___ DA",["1 page adaptée au mobile","Bouton WhatsApp","Google Maps","Livraison en quelques jours"],"Bonjour, le pack Vitrine m'intéresse."],
+["Le plus demandé","Pro","À partir de ___ DA",["3 à 5 pages","Bilingue FR/AR","Formulaire de contact","SEO de base"],"Bonjour, le pack Pro m'intéresse."],
+["Complet","Premium","À partir de ___ DA",["Multilingue FR/EN/AR","Menu ou catalogue","Système de réservation","Domaine + hébergement 1 an"],"Bonjour, le pack Premium m'intéresse."]],
 ctitle:"Travaillons ensemble",ctext:"Vous cherchez un développeur web pour un emploi, un stage ou un projet freelance ? Envoyez-moi un message, je réponds rapidement.",visit:"Voir le site",
 p:[["Espérance Seddouk Handball U14","Site de l'équipe U14 de handball d'Espérance Seddouk : présentation de l'équipe, actualités et informations du club.","Nouveau"],
 ["Site officiel Paylight","Intégration front-end, design responsive, nouvelles sections et optimisation SEO du site de l'entreprise.","Stage"],
@@ -194,13 +220,17 @@ p:[["Espérance Seddouk Handball U14","Site de l'équipe U14 de handball d'Espé
 ["Nexus Consulting","Site d'entreprise en FR/EN/AR avec support RTL/LTR et optimisation mobile.","Multilingue"],
 ["PulseAI : plateforme SaaS IA","Vitrine d'une plateforme d'automatisation par IA : fonctionnalités, tarifs, témoignages et contact.","SaaS"],
 ["Plateforme de don du sang","Met en relation donneurs et receveurs par groupe sanguin et localisation, avec demandes urgentes et tableau de bord admin.","Plateforme"]]},
-ar:{nav_about:"من أنا",nav_skills:"المهارات",nav_projects:"المشاريع",nav_contact:"تواصل",avail:"متاح: دوام كامل، عن بعد أو عمل حر",role:"مطوّر ويب",
-intro:"أصمّم وأطوّر مواقع ويب وقمع مبيعات حديثة وسريعة ومتجاوبة تساعد الشركات على الظهور وجذب العملاء.",cv:"تحميل سيرتي الذاتية",contactme:"تواصل معي",seework:"شاهد أعمالي",
+ar:{nav_about:"من أنا",nav_skills:"المهارات",nav_projects:"المشاريع",nav_offers:"العروض",nav_contact:"تواصل",avail:"متاح: دوام كامل، عن بعد أو عمل حر",role:"مطوّر ويب",
+intro:"أصمّم وأطوّر مواقع ويب وقمع مبيعات حديثة وسريعة ومتجاوبة تساعد الشركات على الظهور وجذب العملاء.",local:"مواقع ويب للمطاعم والصالونات والمحلات في بجاية.",wa:"راسلني على واتساب",cv:"تحميل سيرتي الذاتية",contactme:"تواصل معي",seework:"شاهد أعمالي",seeoffers:"شاهد عروضي",
 st1:"مشاريع منشورة",st2:"لغات في الموقع",st3:"مواقع متعددة اللغات",
 about1:"أنا مطوّر ويب بتكوين في هندسة الويب (INSIM بجاية / ESGI باريس) وخبرة تدريب في شركة Paylight (باريس)، حيث حسّنت الموقع الرسمي وأنشأت قمع مبيعات متكاملاً باستخدام Système.io.",
 about2:"أعمل بـ HTML وCSS وJavaScript وWordPress والتصميم المتجاوب وأساسيات تحسين محركات البحث. أنا مجتهد وموثوق وفضولي، وأرغب في التطور داخل فريق تقني على مشاريع حقيقية لعملاء حقيقيين.",
 path:"المسار",deg:"ليسانس دولية في هندسة الويب",intern:"تدريب مطوّر ويب",
 skillsub:"الأدوات التي أستخدمها لتصميم المواقع وتطويرها وإطلاقها.",projsub:"مجموعة من المواقع والمنصات التي صمّمتها وطوّرتها.",
+offersub:"باقات واضحة وأسعار عادلة. نموذج تجريبي مجاني قبل الالتزام.",offernote:"صيانة شهرية اختيارية. يُطلب عربون لبدء الموقع النهائي.",offerCta:"اطلب هذه الباقة",
+k:[["البداية","واجهة تعريفية","ابتداءً من ___ دج",["صفحة واحدة متجاوبة مع الهاتف","زر واتساب","خريطة Google","التسليم في أيام قليلة"],"مرحباً، أنا مهتم بباقة الواجهة التعريفية."],
+["الأكثر طلباً","احترافية","ابتداءً من ___ دج",["من 3 إلى 5 صفحات","ثنائية اللغة فرنسية/عربية","نموذج اتصال","تحسين أساسي لمحركات البحث"],"مرحباً، أنا مهتم بالباقة الاحترافية."],
+["الأكمل","بريميوم","ابتداءً من ___ دج",["متعددة اللغات فرنسية/إنجليزية/عربية","قائمة أو كتالوج","نظام حجز","نطاق + استضافة لمدة سنة"],"مرحباً، أنا مهتم بباقة بريميوم."]],
 ctitle:"لنعمل معاً",ctext:"تبحث عن مطوّر ويب لوظيفة أو تدريب أو مشروع حر؟ راسلني وسأردّ بسرعة.",visit:"زيارة الموقع",
 p:[["الأمل سدوك كرة اليد U14","موقع فريق كرة اليد لأقل من 14 سنة لنادي إسبيرانس سدوك: تقديم الفريق والأخبار ومعلومات النادي.","جديد"],
 ["الموقع الرسمي لـ Paylight","تكامل الواجهة الأمامية، تصميم متجاوب، أقسام جديدة وتحسين SEO لموقع الشركة.","تدريب"],
@@ -233,6 +263,7 @@ document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-presse
 document.getElementById("grid").innerHTML=P.map((p,i)=>{
 const c=d.p[i];
 return `<article class="card${p[1]?" feat":""}"><div class="shot"><img loading="lazy" alt="${c[0]}" src="${p[2]||"https://image.thum.io/get/width/900/crop/560/"+p[0]}" onerror="this.parentNode.classList.add('ph');this.remove()"></div><div class="cb"><span class="tag">${c[2]}</span><h3>${c[0]}</h3><p>${c[1]}</p><a href="${p[0]}" target="_blank" rel="noopener">${d.visit} ${l==="ar"?"←":"→"}</a></div></article>`}).join("");
+document.getElementById("offers-grid").innerHTML=d.k.map((k,i)=>`<article class="card pack${i===1?" pop":""}"><div class="cb"><span class="tag">${k[0]}</span><h3>${k[1]}</h3><div class="price">${k[2]}</div><ul>${k[3].map(x=>`<li>${x}</li>`).join("")}</ul><a href="https://wa.me/213556283006?text=${encodeURIComponent(k[4])}" target="_blank" rel="noopener">${d.offerCta} ${l==="ar"?"←":"→"}</a></div></article>`).join("");
 try{localStorage.setItem("lang",l)}catch(e){}
 }
 document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>render(b.dataset.l));

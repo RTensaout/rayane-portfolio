@@ -1,236 +1,248 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rayane Tensaout - Web Developer</title>
-  <link rel="stylesheet" href="style.css" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
-    rel="stylesheet"
-  />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rayane Tensaout - Web Developer</title>
+<meta name="description" content="Rayane Tensaout, Web Developer: modern websites, front-end, sales funnels. EN / FR / AR.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1220;--sf:#181c31;--sf2:#20253f;--tx:#eceff8;--mu:#9aa2c0;--ac:#7c9cff;--ac2:#ffb86b;--ln:#2b3152;--r:18px}
+@media(prefers-color-scheme:light){:root[data-theme="auto"]{--bg:#f5f6fb;--sf:#fff;--sf2:#eceffa;--tx:#14182b;--mu:#5b6384;--ac:#3a5bff;--ac2:#d9730d;--ln:#dde1f1}}
+:root[data-theme="light"]{--bg:#f5f6fb;--sf:#fff;--sf2:#eceffa;--tx:#14182b;--mu:#5b6384;--ac:#3a5bff;--ac2:#d9730d;--ln:#dde1f1}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--tx);font-family:'Sora',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+[dir=rtl] body,[dir=rtl] .ar{font-family:'Cairo','Sora',sans-serif}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+nav{display:flex;align-items:center;gap:22px;height:64px}
+.logo{font-weight:800;font-size:1.25rem}.logo span{color:var(--ac)}
+nav ul{display:flex;gap:22px;list-style:none;margin-inline-start:auto}
+nav ul a{color:var(--mu);font-size:.92rem;transition:color .2s}nav ul a:hover{color:var(--tx)}
+.tools{display:flex;gap:8px;align-items:center}
+.lang{display:flex;background:var(--sf);border:1px solid var(--ln);border-radius:99px;padding:3px}
+.lang button,.th{background:none;border:0;color:var(--mu);font:inherit;font-size:.8rem;font-weight:600;padding:5px 11px;border-radius:99px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ac);color:#0f1220}
+.th{border:1px solid var(--ln);background:var(--sf);padding:6px 10px}
+@media(max-width:820px){nav ul{display:none}.tools{margin-inline-start:auto}}
+.hero{padding:76px 0 60px;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:44px}}
+.badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--ln);background:var(--sf);border-radius:99px;padding:6px 14px;font-size:.82rem;color:var(--mu)}
+.dot{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 #4ade8099;animation:p 2s infinite}
+@keyframes p{70%{box-shadow:0 0 0 9px #4ade8000}100%{box-shadow:0 0 0 0 #4ade8000}}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;font-weight:800;margin:20px 0 10px;letter-spacing:-.02em}
+[dir=rtl] h1{letter-spacing:0;line-height:1.3}
+.role{font-size:1.25rem;color:var(--ac);font-weight:600}
+.lead{color:var(--mu);max-width:56ch;margin:18px 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--ln);background:var(--sf);transition:transform .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--ac)}
+.btn.p{background:var(--ac);color:#0f1220;border-color:var(--ac)}
+.photo{position:relative;justify-self:center;width:min(340px,80%)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;display:block;background:var(--sf2);border:1px solid var(--ln)}
+.photo::before{content:"";position:absolute;inset:16px -16px -16px 16px;border-radius:28px;border:2px solid var(--ac2);z-index:-1}
+[dir=rtl] .photo::before{inset:16px 16px -16px -16px}
+.stats{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
+.stats b{display:block;font-size:1.7rem;font-weight:800}.stats small{color:var(--mu)}
+section{padding:72px 0}
+h2{font-size:clamp(1.7rem,3.4vw,2.4rem);font-weight:800;margin-bottom:12px;letter-spacing:-.01em}
+.sub{color:var(--mu);margin-bottom:36px;max-width:60ch}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:40px}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.about p{color:var(--mu);margin-bottom:14px}.about strong{color:var(--tx)}
+.edu{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);padding:24px}
+.edu h3{font-size:1rem;margin-bottom:14px}
+.edu div{padding:12px 0;border-top:1px solid var(--ln);font-size:.92rem}.edu div:first-of-type{border:0;padding-top:0}
+.edu span{display:block;color:var(--mu);font-size:.82rem}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{background:var(--sf);border:1px solid var(--ln);padding:9px 16px;border-radius:99px;font-size:.9rem;transition:border-color .2s,color .2s}
+.chips span:hover{border-color:var(--ac);color:var(--ac)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-5px);border-color:var(--ac)}
+.shot{aspect-ratio:16/10;background:linear-gradient(135deg,var(--sf2),var(--bg));overflow:hidden;border-bottom:1px solid var(--ln)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.cb{padding:20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cb h3{font-size:1.05rem}.cb p{color:var(--mu);font-size:.9rem;flex:1}
+.tag{align-self:flex-start;font-size:.74rem;font-weight:600;color:var(--ac2);border:1px solid var(--ac2);border-radius:99px;padding:2px 10px}
+.cb a{color:var(--ac);font-weight:600;font-size:.92rem;margin-top:6px}
+.card.feat{grid-column:1/-1;flex-direction:row}
+.card.feat .shot{flex:1.2;aspect-ratio:auto;border:0;border-inline-end:1px solid var(--ln);min-height:260px}
+.card.feat .cb{flex:1;justify-content:center;padding:32px}.card.feat h3{font-size:1.5rem}
+@media(max-width:820px){.card.feat{flex-direction:column}.card.feat .shot{aspect-ratio:16/10;min-height:0}}
+.contact{background:var(--sf);border:1px solid var(--ln);border-radius:28px;padding:48px 32px;text-align:center}
+.contact p{color:var(--mu);margin:0 auto 28px;max-width:52ch}
+.cl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.cl a{direction:ltr}
+footer{text-align:center;color:var(--mu);font-size:.85rem;padding:36px 0}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-  <!-- NAVBAR -->
-  <nav class="navbar">
-    <div class="nav-logo">RT.</div>
-    <ul class="nav-links">
-      <li><a href="#hero">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+<header><div class="wrap"><nav>
+<a href="#hero" class="logo">RT<span>.</span></a>
+<ul>
+<li><a href="#about" data-i="nav_about"></a></li>
+<li><a href="#skills" data-i="nav_skills"></a></li>
+<li><a href="#projects" data-i="nav_projects"></a></li>
+<li><a href="#contact" data-i="nav_contact"></a></li>
+</ul>
+<div class="tools">
+<div class="lang" role="group" aria-label="Language">
+<button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="ar" class="ar">عربي</button>
+</div>
+<button class="th" id="th" aria-label="Theme">◐</button>
+</div></nav></div></header>
 
-  <!-- HERO -->
-  <header id="hero" class="hero">
-    <div class="hero-card">
-      <img src="rayane.jpg" alt="Rayane Photo" class="hero-photo" />
-      <div class="hero-text">
-        <p class="hero-badge">Available • Full-time / Remote / Freelance</p>
+<main class="wrap">
+<div class="hero" id="hero">
+<div>
+<span class="badge"><i class="dot"></i><span data-i="avail"></span></span>
+<h1>Rayane Tensaout</h1>
+<div class="role" data-i="role"></div>
+<p class="lead" data-i="intro"></p>
+<div class="btns">
+<a class="btn p" href="CV-Rayane-Tensaout.pdf" download data-i="cv"></a>
+<a class="btn" href="#contact" data-i="contactme"></a>
+<a class="btn" href="#projects" data-i="seework"></a>
+</div>
+<div class="stats">
+<div><b>9</b><small data-i="st1"></small></div>
+<div><b>3</b><small data-i="st2"></small></div>
+<div><b>FR · EN · AR</b><small data-i="st3"></small></div>
+</div>
+</div>
+<div class="photo"><img src="rayane.jpg" alt="Rayane Tensaout"></div>
+</div>
 
-        <h1>Rayane Tensaout</h1>
+<section id="about">
+<h2 data-i="nav_about"></h2>
+<div class="about">
+<div><p data-i="about1"></p><p data-i="about2"></p></div>
+<div class="edu"><h3 data-i="path"></h3>
+<div>INSIM Béjaïa / ESGI Paris<span data-i="deg"></span></div>
+<div>Paylight, Paris<span data-i="intern"></span></div></div>
+</div>
+</section>
 
-        <h2>Web Developer</h2>
+<section id="skills">
+<h2 data-i="nav_skills"></h2>
+<p class="sub" data-i="skillsub"></p>
+<div class="chips" id="chips"></div>
+</section>
 
-        <p class="hero-desc">
-          Web Developer passionate about front-end development, modern websites
-          and sales funnels. Holder of an International Bachelor’s degree in
-          Web Engineering (INSIM Béjaïa / ESGI Paris) with internship experience
-          at Paylight (Paris).
-        </p>
+<section id="projects">
+<h2 data-i="nav_projects"></h2>
+<p class="sub" data-i="projsub"></p>
+<div class="grid" id="grid"></div>
+</section>
 
-        <div class="hero-buttons">
-          <a href="CV-Rayane-Tensaout.pdf" class="btn primary" download>
-            Download my CV
-          </a>
+<section id="contact">
+<div class="contact">
+<h2 data-i="ctitle"></h2>
+<p data-i="ctext"></p>
+<div class="cl">
+<a class="btn p" href="mailto:rayanetensaout@gmail.com">rayanetensaout@gmail.com</a>
+<a class="btn" href="tel:+213556283006">+213 556 28 30 06</a>
+<a class="btn" href="https://wa.me/213556283006" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+</div>
+</section>
+</main>
+<footer>© <span id="y"></span> Rayane Tensaout</footer>
 
-          <a href="#contact" class="btn ghost">
-            Contact me
-          </a>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- ABOUT -->
-  <section id="about" class="section">
-    <h3 class="section-title">About</h3>
-
-    <p class="section-text">
-      I am a Web Developer with a background in Web Engineering
-      (INSIM Béjaïa / ESGI Paris) and internship experience at
-      <strong>Paylight (Paris)</strong>. I contributed to improving the
-      company's official website and creating a complete sales funnel using
-      <strong>Système.io</strong>.
-    </p>
-
-    <p class="section-text">
-      I have experience with <strong>HTML, CSS, JavaScript, WordPress</strong>,
-      responsive web integration and basic <strong>SEO</strong>. I am motivated,
-      reliable and curious, with the desire to improve my skills within a
-      technical team and contribute to real projects for real clients.
-    </p>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills" class="section">
-    <h3 class="section-title">Skills</h3>
-
-    <div class="skills-grid">
-      <span>HTML5</span>
-      <span>CSS3</span>
-      <span>JavaScript</span>
-      <span>WordPress</span>
-      <span>PHP</span>
-      <span>Système.io (Sales Funnels)</span>
-      <span>Responsive Design</span>
-      <span>SEO (Basics)</span>
-      <span>Git (Basics)</span>
-    </div>
-  </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <h3 class="section-title">Projects</h3>
-
-    <div class="projects-grid">
-
-      <article class="project-card">
-        <h4>Paylight Official Website</h4>
-        <p>
-          Participation in the development and improvement of the official
-          website: front-end integration, responsive design, adding sections
-          and SEO optimization.
-        </p>
-        <a href="https://www.paylight.fr" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-
-      <article class="project-card">
-        <h4>Sales Funnel – Système.io</h4>
-        <p>
-          Creation of a complete sales funnel: landing pages, sales page,
-          automations, tags and marketing workflows using Système.io.
-        </p>
-        <a href="https://silaeformation.systeme.io/3dbf608f-8ad59664" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-
-      <article class="project-card">
-        <h4>Bella Pasta – Italian Restaurant Website</h4>
-        <p>
-          Modern one-page website presenting the restaurant, menu, customer
-          reviews and contact form. Elegant design, animations, HTML/CSS/JS
-          integration and mobile optimization.
-        </p>
-        <a href="https://rtensaout.github.io/restaurant-site/" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-            <article class="project-card">
-        <h4>Éclat Coiffure – Modern Hair Salon</h4>
-        <p>
-          Complete development of the Éclat Coiffure showcase website:
-          modern design, dynamic animations, services section, pricing and
-          contact form, fully responsive.
-        </p>
-        <a href="https://rtensaout.github.io/salon-de-coiffure-moderne/" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-
-      <article class="project-card">
-        <h4>Service Offer – Professional Website</h4>
-        <p>
-          Modern showcase website presenting my services: premium design,
-          clear sections (services, skills, portfolio, contact), bilingual
-          French/Arabic version and responsive experience for mobile and PC
-          users to attract clients.
-        </p>
-        <a href="https://rtensaout.github.io/OffreDeServices/" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-
-      <article class="project-card">
-        <h4>Nexus Consulting – Multilingual Website</h4>
-        <p>
-          Professional showcase website presenting the company's services and
-          information. Modern design, multilingual support (FR/EN/AR),
-          RTL/LTR compatibility and mobile optimization.
-        </p>
-        <a href="https://nexus-consulting-mu.vercel.app/" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-
-      <article class="project-card">
-        <h4>PulseAI – AI SaaS Platform</h4>
-        <p>
-          Modern showcase website for an artificial intelligence platform
-          focused on business process automation. Presentation of features,
-          pricing, customer testimonials and contact form.
-        </p>
-        <a href="https://pluseai.vercel.app/" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-
-      <article class="project-card">
-        <h4>Blood Donation Platform</h4>
-        <p>
-          Platform connecting blood donors and recipients with search by blood
-          type and location, urgent requests management, administration
-          dashboard and responsive interface.
-        </p>
-        <a href="https://donssanguinsdz.vercel.app/" target="_blank" rel="noopener noreferrer">
-          View website
-        </a>
-      </article>
-
-    </div>
-  </section>
-
-
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <h3 class="section-title">Contact</h3>
-
-    <p class="section-text">
-      Interested in my profile? Feel free to contact me for a job opportunity,
-      internship or freelance project.
-    </p>
-
-    <div class="contact-box">
-      <p>
-        Email :
-        <a href="mailto:rayanetensaout@gmail.com">
-          rayanetensaout@gmail.com
-        </a>
-      </p>
-
-      <p>
-        Phone :
-        <a href="tel:+33745907771">
-          +33 7 45 90 77 71
-        </a>
-      </p>
-    </div>
-  </section>
-
-
-  <footer class="footer">
-    <p>
-      © <span id="year"></span> • Rayane Tensaout • Portfolio
-    </p>
-  </footer>
-
-
-  <script src="script.js"></script>
+<script>
+const T={
+en:{nav_about:"About",nav_skills:"Skills",nav_projects:"Projects",nav_contact:"Contact",avail:"Available: full-time, remote or freelance",role:"Web Developer",
+intro:"I build modern, fast and responsive websites and sales funnels that help businesses get noticed and get clients.",cv:"Download my CV",contactme:"Contact me",seework:"See my work",
+st1:"projects online",st2:"languages on site",st3:"multilingual sites",
+about1:"I am a Web Developer with a background in Web Engineering (INSIM Béjaïa / ESGI Paris) and internship experience at Paylight (Paris), where I improved the official website and built a complete sales funnel with Système.io.",
+about2:"I work with HTML, CSS, JavaScript, WordPress, responsive integration and basic SEO. I am motivated, reliable and curious, and I want to grow inside a technical team on real projects for real clients.",
+path:"Background",deg:"International Bachelor's degree in Web Engineering",intern:"Web developer internship",
+skillsub:"The tools I use to design, build and launch websites.",projsub:"A selection of websites and platforms I designed and developed.",
+ctitle:"Let's work together",ctext:"Looking for a web developer for a job, an internship or a freelance project? Send me a message, I reply quickly.",visit:"View website",
+p:[["Esperance Seddouk Handball U14","Website for the U14 handball team of Esperance Seddouk: team presentation, news and club information.","New"],
+["Paylight Official Website","Front-end integration, responsive design, new sections and SEO optimization of the company website.","Internship"],
+["Sales Funnel: Système.io","Complete funnel: landing pages, sales page, automations, tags and marketing workflows.","Marketing"],
+["Bella Pasta: Italian Restaurant","One-page restaurant website: menu, customer reviews, contact form, animations and mobile optimization.","Showcase"],
+["Éclat Coiffure: Hair Salon","Showcase site with services, pricing, animations and contact form, fully responsive.","Showcase"],
+["Service Offer Website","Premium showcase of my services: bilingual French/Arabic, clear sections and a smooth mobile experience.","Bilingual"],
+["Nexus Consulting","Company website in FR/EN/AR with RTL/LTR support and mobile optimization.","Multilingual"],
+["PulseAI: AI SaaS Platform","Showcase for an AI automation platform: features, pricing, testimonials and contact form.","SaaS"],
+["Blood Donation Platform","Connects donors and recipients by blood type and location, with urgent requests and an admin dashboard.","Platform"]]},
+fr:{nav_about:"À propos",nav_skills:"Compétences",nav_projects:"Projets",nav_contact:"Contact",avail:"Disponible : temps plein, remote ou freelance",role:"Développeur Web",
+intro:"Je crée des sites web et des tunnels de vente modernes, rapides et responsive qui aident les entreprises à se faire remarquer et à trouver des clients.",cv:"Télécharger mon CV",contactme:"Me contacter",seework:"Voir mes projets",
+st1:"projets en ligne",st2:"langues sur le site",st3:"sites multilingues",
+about1:"Je suis développeur web avec une formation en Ingénierie Web (INSIM Béjaïa / ESGI Paris) et une expérience de stage chez Paylight (Paris), où j'ai amélioré le site officiel et créé un tunnel de vente complet avec Système.io.",
+about2:"Je travaille avec HTML, CSS, JavaScript, WordPress, l'intégration responsive et les bases du SEO. Motivé, fiable et curieux, je veux progresser au sein d'une équipe technique sur de vrais projets pour de vrais clients.",
+path:"Parcours",deg:"Licence internationale en Ingénierie Web",intern:"Stage développeur web",
+skillsub:"Les outils que j'utilise pour concevoir, développer et lancer des sites.",projsub:"Une sélection de sites et de plateformes que j'ai conçus et développés.",
+ctitle:"Travaillons ensemble",ctext:"Vous cherchez un développeur web pour un emploi, un stage ou un projet freelance ? Envoyez-moi un message, je réponds rapidement.",visit:"Voir le site",
+p:[["Espérance Seddouk Handball U14","Site de l'équipe U14 de handball d'Espérance Seddouk : présentation de l'équipe, actualités et informations du club.","Nouveau"],
+["Site officiel Paylight","Intégration front-end, design responsive, nouvelles sections et optimisation SEO du site de l'entreprise.","Stage"],
+["Tunnel de vente : Système.io","Tunnel complet : pages de capture, page de vente, automatisations, tags et workflows marketing.","Marketing"],
+["Bella Pasta : restaurant italien","Site one-page : menu, avis clients, formulaire de contact, animations et optimisation mobile.","Vitrine"],
+["Éclat Coiffure : salon","Site vitrine avec services, tarifs, animations et formulaire de contact, entièrement responsive.","Vitrine"],
+["Site d'offre de services","Vitrine premium de mes services : version bilingue français/arabe, sections claires et expérience mobile fluide.","Bilingue"],
+["Nexus Consulting","Site d'entreprise en FR/EN/AR avec support RTL/LTR et optimisation mobile.","Multilingue"],
+["PulseAI : plateforme SaaS IA","Vitrine d'une plateforme d'automatisation par IA : fonctionnalités, tarifs, témoignages et contact.","SaaS"],
+["Plateforme de don du sang","Met en relation donneurs et receveurs par groupe sanguin et localisation, avec demandes urgentes et tableau de bord admin.","Plateforme"]]},
+ar:{nav_about:"من أنا",nav_skills:"المهارات",nav_projects:"المشاريع",nav_contact:"تواصل",avail:"متاح: دوام كامل، عن بعد أو عمل حر",role:"مطوّر ويب",
+intro:"أصمّم وأطوّر مواقع ويب وقمع مبيعات حديثة وسريعة ومتجاوبة تساعد الشركات على الظهور وجذب العملاء.",cv:"تحميل سيرتي الذاتية",contactme:"تواصل معي",seework:"شاهد أعمالي",
+st1:"مشاريع منشورة",st2:"لغات في الموقع",st3:"مواقع متعددة اللغات",
+about1:"أنا مطوّر ويب بتكوين في هندسة الويب (INSIM بجاية / ESGI باريس) وخبرة تدريب في شركة Paylight (باريس)، حيث حسّنت الموقع الرسمي وأنشأت قمع مبيعات متكاملاً باستخدام Système.io.",
+about2:"أعمل بـ HTML وCSS وJavaScript وWordPress والتصميم المتجاوب وأساسيات تحسين محركات البحث. أنا مجتهد وموثوق وفضولي، وأرغب في التطور داخل فريق تقني على مشاريع حقيقية لعملاء حقيقيين.",
+path:"المسار",deg:"ليسانس دولية في هندسة الويب",intern:"تدريب مطوّر ويب",
+skillsub:"الأدوات التي أستخدمها لتصميم المواقع وتطويرها وإطلاقها.",projsub:"مجموعة من المواقع والمنصات التي صمّمتها وطوّرتها.",
+ctitle:"لنعمل معاً",ctext:"تبحث عن مطوّر ويب لوظيفة أو تدريب أو مشروع حر؟ راسلني وسأردّ بسرعة.",visit:"زيارة الموقع",
+p:[["الأمل سدوك كرة اليد U14","موقع فريق كرة اليد لأقل من 14 سنة لنادي إسبيرانس سدوك: تقديم الفريق والأخبار ومعلومات النادي.","جديد"],
+["الموقع الرسمي لـ Paylight","تكامل الواجهة الأمامية، تصميم متجاوب، أقسام جديدة وتحسين SEO لموقع الشركة.","تدريب"],
+["قمع المبيعات Système.io","قمع كامل: صفحات هبوط، صفحة بيع، أتمتة، وسوم وسير عمل تسويقي.","تسويق"],
+["Bella Pasta: مطعم إيطالي","موقع من صفحة واحدة: القائمة وآراء الزبائن ونموذج اتصال وحركات وتحسين للهاتف.","عرض"],
+["Éclat Coiffure: صالون حلاقة","موقع تعريفي بالخدمات والأسعار وحركات ونموذج اتصال، متجاوب بالكامل.","عرض"],
+["موقع عرض الخدمات","واجهة احترافية لخدماتي: نسخة ثنائية اللغة فرنسية/عربية وأقسام واضحة وتجربة سلسة على الهاتف.","ثنائي اللغة"],
+["Nexus Consulting","موقع شركة بالفرنسية والإنجليزية والعربية مع دعم RTL/LTR وتحسين للهاتف.","متعدد اللغات"],
+["PulseAI: منصة ذكاء اصطناعي","واجهة لمنصة أتمتة بالذكاء الاصطناعي: الميزات والأسعار والشهادات ونموذج اتصال.","SaaS"],
+["منصة التبرع بالدم","تربط المتبرعين بالمحتاجين حسب فصيلة الدم والموقع، مع طلبات عاجلة ولوحة تحكم للإدارة.","منصة"]]}
+};
+const P=[
+["https://esperance-seddouk-u14.vercel.app/",1],
+["https://www.paylight.fr",0],
+["https://silaeformation.systeme.io/3dbf608f-8ad59664",0],
+["https://rtensaout.github.io/restaurant-site/",0],
+["https://rtensaout.github.io/salon-de-coiffure-moderne/",0],
+["https://rtensaout.github.io/OffreDeServices/",0],
+["https://nexus-consulting-mu.vercel.app/",0],
+["https://pluseai.vercel.app/",0],
+["https://donssanguinsdz.vercel.app/",0]];
+const SK=["HTML5","CSS3","JavaScript","WordPress","PHP","Système.io","Responsive Design","SEO","Git"];
+document.getElementById("chips").innerHTML=SK.map(s=>`<span>${s}</span>`).join("");
+document.getElementById("y").textContent=new Date().getFullYear();
+function render(l){
+const d=T[l];
+document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";
+document.querySelectorAll("[data-i]").forEach(e=>e.textContent=d[e.dataset.i]);
+document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));
+document.getElementById("grid").innerHTML=P.map((p,i)=>{
+const c=d.p[i];
+return `<article class="card${p[1]?" feat":""}"><div class="shot"><img loading="lazy" alt="${c[0]}" src="https://image.thum.io/get/width/900/crop/560/${p[0]}" onerror="this.style.display='none'"></div><div class="cb"><span class="tag">${c[2]}</span><h3>${c[0]}</h3><p>${c[1]}</p><a href="${p[0]}" target="_blank" rel="noopener">${d.visit} ${l==="ar"?"←":"→"}</a></div></article>`}).join("");
+try{localStorage.setItem("lang",l)}catch(e){}
+}
+document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>render(b.dataset.l));
+let l="en";
+try{l=localStorage.getItem("lang")||""}catch(e){}
+if(!T[l]){const n=(navigator.language||"en").slice(0,2);l=T[n]?n:"en"}
+render(l);
+const r=document.documentElement;
+document.getElementById("th").onclick=()=>{
+const cur=r.dataset.theme||"auto";
+r.dataset.theme=cur==="light"?"dark":"light";
+};
+</script>
 </body>
 </html>
